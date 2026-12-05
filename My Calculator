@@ -1,1 +1,27 @@
 
+print("===== ماشین حساب من =====")
+
+num1 = float(input("عدد اول را وارد کن: "))
+operator = input("عملگر را وارد کن (+ - * /): ")
+num2 = float(input("عدد دوم را وارد کن: "))
+
+if operator == "+":
+    result = num1 + num2
+
+elif operator == "-":
+    result = num1 - num2
+
+elif operator == "*":
+    result = num1 * num2
+
+elif operator == "/":
+    if num2 != 0:
+        result = num1 / num2
+    else:
+        result = "تقسیم بر صفر امکان‌پذیر نیست!"
+
+else:
+    result = "عملگر نامعتبر است!"
+
+print("نتیجه:", result)
+
